@@ -27,7 +27,7 @@ const int LR_BIN2 = 11;
 const int LR_PWMB = 12;
 
 // --- 右前輪 (RF) ---
-const int RF_PWMB = 23;
+const int RF_PWMB = 22;
 const int RF_BIN2 = 19;
 const int RF_BIN1 = 18;
 
